@@ -22,12 +22,12 @@ public sealed class GroupByDialogV : LinearLayout {
 
     var groupMode = new RadioGroup(context) { Orientation = Orientation.Horizontal };
     groupMode.SetPadding(DimensU.Spacing);
-    groupMode.AddView(new RadioButton(context) { Text = "Group by" });
-    groupMode.AddView(new RadioButton(context) { Text = "Group by - Then by" });
+    groupMode.AddView(new RadioButton(context) { Text = dataContext.TxtIsGroupBy });
+    groupMode.AddView(new RadioButton(context) { Text = dataContext.TxtIsThenBy });
     groupMode.BindChecked(dataContext, nameof(GroupByDialog.GroupMode), x => x.GroupMode,
       (s, v) => s.GroupMode = v, [GroupMode.GroupBy, GroupMode.ThenBy], bindings);
 
-    var recursive = new CheckBox(context) { Text = "Group recursive" }
+    var recursive = new CheckBox(context) { Text = dataContext.TxtIsRecursive }
       .BindChecked(dataContext, nameof(GroupByDialog.IsRecursive), x => x.IsRecursive, (s, v) => s.IsRecursive = v, bindings);
 
     AddView(tree, LPU.Linear(LPU.Match, DisplayU.DpToPx(300), 1f));
