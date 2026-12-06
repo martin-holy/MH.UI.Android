@@ -1,7 +1,6 @@
 ﻿using Android.Content;
 using Android.Graphics.Drawables;
 using Android.Widget;
-using AndroidX.Core.Content;
 using MH.UI.Android.Utils;
 
 namespace MH.UI.Android.Controls;
