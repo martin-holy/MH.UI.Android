@@ -23,9 +23,9 @@
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<RepositoryUrl>https://github.com/martin-holy/MH.UI.Android</RepositoryUrl>
 
-		<Version>4.0.2</Version>
+		<Version>4.1.0</Version>
 		<AssemblyVersion>4.0.0.0</AssemblyVersion>
-		<FileVersion>4.0.2.0</FileVersion>
+		<FileVersion>4.1.0.0</FileVersion>
 
 		<IncludeSymbols>true</IncludeSymbols>
 		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
@@ -36,12 +36,12 @@
     <PackageReference Include="Xamarin.AndroidX.ViewPager2" Version="1.1.0.7" />
   </ItemGroup>
 
-	<ItemGroup Condition="'$(Configuration)'=='Release'">
-		<PackageReference Include="MH.UI" Version="6.1.0" />
-		<PackageReference Include="MH.Utils" Version="5.1.0" />
+	<ItemGroup Condition="'$(Configuration)'=='Release' and '$(UseLocalProjects)'!='true'">
+		<PackageReference Include="MH.UI" Version="6.2.0" />
+		<PackageReference Include="MH.Utils" Version="5.3.0" />
 	</ItemGroup>
 
-	<ItemGroup Condition="'$(Configuration)'=='Debug'">
+	<ItemGroup Condition="'$(Configuration)'=='Debug' or '$(UseLocalProjects)'=='true'">
 		<ProjectReference Include="..\..\..\MH.UI\src\MH.UI\MH.UI.csproj" />
 		<ProjectReference Include="..\..\..\MH.Utils\src\MH.Utils\MH.Utils.csproj" />
 	</ItemGroup>

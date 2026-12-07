@@ -1,7 +1,9 @@
-4.1.0(not released):
+4.1.0:
 	- [U] ImagingU: GetVideoMetadata obsolete
 	- [U] .NET 10.0
 	- [N] Czech translation
+	- [U] MH.UI 6.2.0
+	- [U] MH.Utils 5.3.0
 
 4.0.2:
 	- [U] MH.UI 6.1.0
